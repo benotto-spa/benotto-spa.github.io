@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root {
+  color-scheme: dark;
+  --forest: #10251d;
+  --panel: #172e24;
+  --ink: #f6f2e8;
+  --muted: #c0cdc3;
+  --gold: #e3c397;
+  --edge: #45564a;
+  --serif: "Playfair Display", Georgia, serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--forest); font: 1rem/1.55 "DM Sans", system-ui, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.wrap { width: min(100% - 3rem, 67rem); margin-inline: auto; }
+.top { border-bottom: 1px solid var(--edge); background: #0e211a; }
+.top-inner, nav { display: flex; align-items: center; }
+.top-inner { justify-content: space-between; min-height: 4.5rem; gap: 1rem; }
+.wordmark { display: inline-block; flex-shrink: 0; }
+.wordmark img { display: block; width: clamp(7.5rem, 18vw, 10.5rem); height: auto; }
+i { color: var(--gold); }
+nav { gap: clamp(.8rem, 4vw, 2.25rem); color: var(--muted); }
+nav a:hover, .direct:hover { color: var(--gold); }
+.hero {
+  background: linear-gradient(90deg, rgba(16, 37, 29, .88), rgba(16, 37, 29, .55)),
+    url("assets/spa-background.webp") center 46% / cover no-repeat,
+    var(--forest);
+  border-bottom: 1px solid var(--edge);
+}
+.hero-inner { padding-block: max(13.5rem, 18vw) 2.5rem; }
+.eyebrow { margin: 0 0 1rem; color: var(--gold); font-size: .875rem; font-weight: 700; letter-spacing: .18em; }
+h1, h2 { font-family: var(--serif); font-weight: 500; margin: 0; line-height: 1.12; }
+h1 { font-size: clamp(2.65rem, 7vw, 5.25rem); letter-spacing: -.045em; }
+.intro { color: var(--ink); font-size: 1.125rem; margin: 1.3rem 0 1.8rem; }
+.hero-link { display: inline-flex; padding: .75rem 1.15rem; border: 1px solid var(--gold); border-radius: .4rem; color: #172a20; background: var(--gold); font-weight: 700; }
+.hero-link:hover { background: #f4d9b2; }
+.brand { padding-block: 3rem; scroll-margin-top: 1rem; }
+#woom {
+  --panel: #4b172c;
+  --muted: #f9e3eb;
+  --gold: #f4cfdb;
+  --edge: #a3687d;
+  --ink: #fff6fb;
+  background: var(--forest);
+  color: var(--ink);
+}
+#woom .logo { background: #391021; }
+#woom .icon { background: #391021; }
+#woom .badge { border-color: var(--edge); }
+.brand-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.logo { display: grid; place-items: center; width: 5rem; height: 4.3rem; border: 1px solid var(--edge); border-radius: .55rem; background: #0d2119; }
+.logo img { display: block; object-fit: contain; height: auto; }
+.otto-logo { width: 7.8rem; height: auto; padding: .5rem; gap: .2rem; }
+.otto-tagline { color: var(--ink); font-size: .8125rem; line-height: 1.2; }
+.otto-logo img { width: 3.45rem; filter: brightness(0) invert(1); }
+.woom-logo img { width: 4rem; }
+h2 { font-size: clamp(2rem, 5vw, 3.1rem); }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+.card { background: var(--panel); border: 1px solid var(--edge); border-radius: .8rem; padding: clamp(1rem, 3vw, 1.55rem); }
+.card-head { padding: 0 .15rem 1rem; }
+.badge { display: inline-block; color: var(--gold); border: 1px solid #79694e; border-radius: 2rem; padding: .2rem .65rem; font-size: .875rem; font-weight: 600; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { border-top: 1px solid var(--edge); }
+.row { display: flex; gap: .85rem; align-items: center; padding: .65rem .35rem; min-height: 4.15rem; border-radius: .25rem; }
+.row:hover { background: #ffffff0b; }
+.icon { display: grid; place-items: center; flex: 0 0 2.4rem; height: 2.4rem; border-radius: 50%; background: #263d31; color: var(--gold); }
+svg { width: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+strong, small { display: block; }
+strong { font-weight: 650; }
+small, .direct { font-size: .9rem; color: var(--muted); }
+.direct { display: inline-block; padding: .25rem .35rem .1rem 3.6rem; text-decoration: underline; text-underline-offset: .2em; }
+footer { border-top: 1px solid var(--edge); color: var(--muted); font-size: .9rem; padding-block: 1.25rem; }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; }
+@media (max-width: 50rem) {
+  .hero {
+    background: linear-gradient(to bottom, rgba(16, 37, 29, .35), var(--forest)) top / 100% 52.66vw no-repeat,
+      url("assets/spa-background.webp") top center / 100% auto no-repeat,
+      var(--forest);
+  }
+  .hero-inner { padding-block: calc(52.66vw + 1rem) 2.5rem; }
+}
+@media (max-width: 42rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .cards { grid-template-columns: 1fr; }
+}
+@media (max-width: 23rem) {
+  .top-inner { flex-wrap: wrap; padding-block: .85rem; gap: .5rem; }
+}
