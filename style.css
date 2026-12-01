@@ -52,9 +52,8 @@ h1 { font-size: clamp(2.65rem, 7vw, 5.25rem); letter-spacing: -.045em; }
 .brand-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
 .logo { display: grid; place-items: center; width: 5rem; height: 4.3rem; border: 1px solid var(--edge); border-radius: .55rem; background: #0d2119; }
 .logo img { display: block; object-fit: contain; height: auto; }
-.otto-logo { width: 7.8rem; height: auto; padding: .5rem; gap: .2rem; }
-.otto-tagline { color: var(--ink); font-size: .8125rem; line-height: 1.2; }
-.otto-logo img { width: 3.45rem; filter: brightness(0) invert(1); }
+.otto-logo { width: 7.8rem; height: auto; padding: .5rem; }
+.otto-logo img { width: 4.4rem; }
 .woom-logo img { width: 4rem; }
 h2 { font-size: clamp(2rem, 5vw, 3.1rem); }
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
