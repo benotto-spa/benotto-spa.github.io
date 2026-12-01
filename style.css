@@ -22,7 +22,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 .wordmark img { display: block; width: clamp(7.5rem, 18vw, 10.5rem); height: auto; }
 i { color: var(--gold); }
 nav { gap: clamp(.8rem, 4vw, 2.25rem); color: var(--muted); }
-nav a:hover, .direct:hover { color: var(--gold); }
+nav a:hover { color: var(--gold); }
 .hero {
   background: linear-gradient(90deg, rgba(16, 37, 29, .88), rgba(16, 37, 29, .55)),
     url("assets/spa-background.webp") center 46% / cover no-repeat,
@@ -68,8 +68,7 @@ li { border-top: 1px solid var(--edge); }
 svg { width: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 strong, small { display: block; }
 strong { font-weight: 650; }
-small, .direct { font-size: .9rem; color: var(--muted); }
-.direct { display: inline-block; padding: .25rem .35rem .1rem 3.6rem; text-decoration: underline; text-underline-offset: .2em; }
+small { font-size: .9rem; color: var(--muted); }
 footer { border-top: 1px solid var(--edge); color: var(--muted); font-size: .9rem; padding-block: 1.25rem; }
 footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; }
 @media (max-width: 50rem) {
